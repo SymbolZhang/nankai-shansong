@@ -1,0 +1,157 @@
+/* 八里台联机版 */
+#online{display:flex;align-items:center;gap:7px;margin-left:auto;font-size:14px;font-weight:600;color:#454c49;white-space:nowrap}
+#online span,.presence.here:after{background:#0db276;border-radius:50%;width:8px;height:8px}
+.headAction{font-weight:700;height:42px;gap:7px;font-size:16px}
+.headAction svg{stroke-width:2.1}
+.headAction[data-action=rank] svg{fill:#ffdf38}
+#profile[aria-label="注册骑手"]{background:var(--sun);border:none;padding:0 16px;height:43px;border-radius:12px;gap:6px;font-size:16px}
+#network{position:fixed;top:calc(var(--head) + 8px);left:50%;transform:translateX(-50%);color:#fff;background:#9c430e;padding:8px 14px;border-radius:12px;z-index:11;font-size:14px;white-space:nowrap}
+#loading{text-align:center}#loading b{font-size:22px}
+#summary{max-width:calc(100% - 128px)}
+.moreRows,.secondaryFull,.centerLink{width:100%;margin-top:12px}
+.moreRows,.secondaryFull{min-height:44px;border-radius:12px;font-weight:650}
+.receiptLink{margin:14px 0 1px 33px;font-size:14px;color:#295892;font-weight:600}
+dialog{max-height:90vh;max-height:91dvh;overflow:auto;scrollbar-width:none;padding-bottom:max(23px,env(safe-area-inset-bottom));outline:none}
+dialog::-webkit-scrollbar{display:none}
+dialog [aria-busy=true]{cursor:progress}
+dialog select{appearance:none;padding-right:34px;background: #fafafa url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23434950' stroke-width='2.2'%3E%3Cpath d='m5 9 7 7 7-7'/%3E%3C/svg%3E") no-repeat right 13px center}
+dialog input[type=checkbox]:not([type=file]){width:18px;height:18px;min-height:0;flex:none;padding:0;margin:1px 0 0;accent-color:#101112;cursor:pointer}
+dialog .checkLine{display:flex;gap:9px;color:#626569;line-height:1.58;font-size:12.5px;font-weight:450;cursor:pointer}
+dialog .shareLog{font-size:14px;font-weight:600;color:var(--ink)}
+dialog .faces{justify-content:space-between;padding-inline:3px;flex-wrap:nowrap;gap:7px}
+dialog .faces button,dialog .faces .camera{width:calc((100% - 35px)/6);max-width:50px}
+dialog .faces .avatar{display:block;width:100%}
+dialog .dangerLink{font-weight:500;color:#a23b2e;margin:9px auto 0;display:flex}
+dialog .redButton{background:#ca3727;color:white}
+.registration .primary{margin-top:18px}
+.registration .centerLink,.invite .centerLink{margin-top:4px}
+.keyCard{padding:19px 14px;display:flex;align-items:center;gap:15px;background:#fff8d3;border-radius:14px}
+.keyCard code{font:700 18px/1.5 Consolas,monospace;overflow-wrap:anywhere;user-select:all;flex:1}
+.identity{display:flex;align-items:center;gap:13px;min-width:0}
+.identity>div{flex:1;min-width:0}
+.identity bdi,.who bdi,.champ bdi{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700;font-size:18px}
+.identity small,.who small,.score small{font-size:13px;display:block;color:#787b7d;margin-top:2px}
+.identity .avatar{width:56px;flex-shrink:0}
+.identity em{font-style:normal;font-size:13px;color:#777;white-space:nowrap}
+.identity em.onlineFlag{color:#07864d}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1.15fr;text-align:center;background:#fbf9ed;border-radius:14px;margin:21px 0 10px;padding:17px 2px}
+.metrics div{font-size:12.5px;color:#6a6657}
+.metrics strong{display:block;font:800 24px/1.25 var(--number);margin-bottom:3px;color:#191916;letter-spacing:-.5px}
+.menuButton{height:55px;width:100%;justify-content:flex-start;border-bottom:1px solid #eaebe9;gap:11px}
+.menuButton svg{stroke-width:1.85}
+.podium:before,.emptyRank:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(#bb7c0038 1.1px,transparent 1.5px) 0 0/7px 7px;mask-image:linear-gradient(120deg,#000,transparent 31%,transparent 65%,#000)}
+.inviteCard{width:min(100%,350px,calc(75dvh - 166px));min-width:210px;display:block;margin:0 auto;aspect-ratio:3/4;border-radius:13px;touch-action:auto;-webkit-touch-callout:default}
+.inviteTools{display:flex;justify-content:space-around;align-items:center;margin-top:5px;min-height:44px}
+.inviteTools button,.inviteTools a{font-weight:650;font-size:14px;color:#27569c;text-decoration:none;display:inline-flex;align-items:center;gap:5px;min-height:40px}
+.trackRider{background:#fff6c1;color:#342700;font-weight:700;min-height:42px;border-radius:11px;width:100%;margin-top:-4px}
+#summary.peerView bdi{min-width:0;overflow:hidden;text-overflow:ellipsis;max-width:8em}
+#summary.peerView svg:last-child{display:block;min-width:16px;width:17px}
+.rider.following{z-index:3}.rider.following .avatar{border-color:#1268f5;box-shadow:0 0 0 3px white}
+.shareURL{overflow-wrap:anywhere;font-size:13px;user-select:all;text-align:center;color:#5b6269;margin-bottom:0}
+.invite .primary{margin-top:3px}.invite .top{margin-bottom:13px}
+.ranking,.detail{width:min(510px,calc(100% - 28px))}
+.ranking .top{margin-bottom:13px}
+.ranking h2{font-size:28px;font-weight:900;letter-spacing:-1px;transform:skew(-6deg);-webkit-text-stroke:.5px}
+.rankPageHead,.rankToggle,.rankButtons,.recordSummary,.pagination{display:flex;justify-content:space-between;align-items:center}
+.rankPageHead{font-size:13px;color:#686965;margin-bottom:14px}
+.rankToggle{border-radius:11px;padding:3px;background:#f2f3f3;gap:2px}
+.rankToggle button{padding:0 17px;height:32px;font-weight:700;font-size:14px;border-radius:9px}
+.rankToggle .on{background:#191a1d;color:#fff}
+.podium,.emptyRank{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(170deg,#ffdf25 0%,#ffd522 55%,#ffec93);border-radius:17px;display:flex;justify-content:center;align-items:end;gap:6px;padding:18px 14px 0;margin:0 0 12px}
+.podium:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.45;background:linear-gradient(120deg,transparent 20%,#fff5 20%,#fff5 27%,transparent 27%,transparent 31%,#fff4 31%,#fff4 33%,transparent 33%)}
+.champ{flex-direction:column;justify-content:flex-end;gap:0;width:32%;max-width:134px;--step:35px}
+.champ.place1{order:2;--step:53px}.champ.place2{order:1;--step:42px}.champ.place3{order:3}
+.podium.n2 .place1{order:0}
+.medallion{position:relative;display:flex;justify-content:center;margin:0 0 10px;filter:drop-shadow(0 3px 3px #a46b002b)}
+.medallion .avatar{width:53px;border:3px solid white;box-shadow:none}
+.medallion>svg{fill:#fff8c4;position:absolute;top:-23px;transform:rotate(-9deg);color:#261b05}
+.place1 .avatar{width:68px;border-color:#fff7ca}
+.place1 .medallion{margin-top:16px}
+.medallion strong{font:900 italic 15px var(--number);position:absolute;right:-2px;bottom:-4px;border-radius:50%;width:23px;height:23px;display:grid;place-items:center;border:2px solid #fff;background:#e0e5eb}
+.place1 strong{background:#1d1b17;color:#ffdd00}.place3 strong{background:#e5ab73}
+.champ bdi{font-size:15px;max-width:100%;margin:0 auto 6px}
+.champ>span{display:block;width:100%;font-size:12px;background:#fff9dcbd;border-radius:9px 9px 0 0;height:var(--step);padding-top:5px}
+.place1>span{background:#fffcef}
+.champ span b{font:900 italic 20px/1.2 var(--number)}
+.emptyRank{min-height:196px;flex-direction:column;align-items:center;gap:13px;padding:21px}
+.emptyRank b{font-size:17px}.emptyRank button{background:#181a1b;color:white}
+.rankRow,.receipt summary{display:flex;gap:13px;text-align:left;width:100%;align-items:center;justify-content:flex-start;min-height:72px;border-bottom:1px solid var(--line)}
+.rankRow .number{font:800 italic 19px var(--number);text-align:center;color:#737678;min-width:30px}
+.rankRow .avatar{width:41px}
+.rankRow.mine{background:#fffcf0}
+.presence{position:relative}.presence.here:after{content:"";position:absolute;right:0;bottom:1px;border:2px solid white;width:9px;height:9px}
+.who{flex:1;min-width:0;line-height:1.35}
+.who bdi{display:inline-block;vertical-align:middle;font-size:16px;max-width:calc(100% - 24px)}
+.who em{display:inline-block;font-size:11px;font-style:normal;font-weight:800;background:#ffdf25;border-radius:4px;padding:1px 4px;vertical-align:middle;margin-left:4px}
+.score{min-width:60px;padding-right:6px;text-align:right;font-size:12px}
+.score strong{font:800 20px/1.2 var(--number)}
+.rankButtons{margin-top:12px}.rankButtons button:last-child{font-size:13px;color:#6f7277}
+.recordSummary{font-size:14px;margin:12px 2px 21px;color:#60656b}
+.recordSummary b{color:var(--ink)}
+.miniTitle{font-size:18px;margin:16px 0 0}
+.receipt summary{cursor:pointer;list-style:none;min-height:67px;line-height:1.6}
+.receipt summary::-webkit-details-marker{display:none}
+.receipt summary span:first-child{flex:1}
+.receipt summary .right{text-align:right;white-space:nowrap}
+.receipt summary small{display:block;font-size:13px;color:#666a6c}
+.receipt[open] summary svg{transform:rotate(180deg)}
+.receiptBody{background:#f7f8f8;border-radius:12px;padding:9px 13px 4px;margin:7px 0}
+.receiptBody .data-row{border:0;min-height:30px;font-size:13px;padding:4px 0}
+.receiptBody .data-row strong{font-weight:600}
+.receiptBody button{font-size:14px}
+.private{display:flex;gap:6px;align-items:center;padding:15px 0}
+.pagination:not(:empty){margin-top:15px;justify-content:center;gap:15px}
+@media(hover:hover){.headAction:hover,.menuButton:hover{color:#875300}.rankRow:hover{background:#fff9dc}.redButton:hover{background:#ac2d1d}}
+@media(max-width:1100px){header{gap:15px}#profile b{max-width:5em}.campus{font-size:15px}}
+@media(max-width:960px){.campus{display:none}}
+@media(max-width:760px){
+  #online{font-size:12px;gap:5px}#online span{height:7px;width:7px}
+  .headAction{font-size:14px;gap:4px;padding:0 4px;height:40px}.headAction svg{width:19px}
+  .headAction[data-action=invite]{min-width:34px}.headAction[data-action=invite] span{display:none}
+  #profile[aria-label="注册骑手"]{padding:0 11px;font-size:14px;height:34px;border-radius:10px}
+  #profile[aria-label="注册骑手"] b{display:block;font-size:13px;max-width:none}
+  #profile b{display:none}
+  #summary{max-width:calc(100% - 94px);padding-inline:11px;font-size:13px;gap:7px}
+  .identity .avatar{width:47px}
+  .ranking,.detail{padding:20px}
+  .rankRow,.receipt summary{gap:9px}
+  .who small,.score small{font-size:12px}
+  .ranking h2{font-size:25px}
+  .medallion .avatar{width:47px}.place1 .avatar{width:59px}
+  .champ bdi{font-size:14px}.rankRow .number{font-size:17px;min-width:24px}
+  .score strong{font-size:18px}.identity small{font-size:12px}
+  .rankRow .avatar{width:39px}
+  .metrics strong{font-size:22px}
+}
+@media(max-width:470px){
+  header{gap:6px}
+  #online{display:none}.brand{margin-right:auto}
+  .rankToggle button{padding:0 14px}
+  .rankPageHead{font-size:12px}
+  .identity{gap:9px}
+  .identity .smallbtn{font-size:13px;padding:0 10px}
+  .rankPageHead>span{margin-left:7px;text-align:right}
+  .registration .checkLine{margin-top:14px}
+  .rankRow{min-height:66px}
+}
+@media(max-width:370px){
+  header{gap:4px;padding-inline:9px}.brand{font-size:18px}.brand svg{width:31px}
+  .headAction{font-size:13px;padding:0 3px}
+  .headAction[data-action=invite]{min-width:28px}
+  #profile[aria-label="注册骑手"]{padding-inline:8px}
+  #summary{font-size:12px;gap:5px;padding-inline:8px}
+  #summary span{padding-left:5px}
+  .ranking,.detail{padding:16px}
+  .rankToggle button{padding-inline:11px}
+  .metrics strong{font-size:19px}.metrics div{font-size:12px}
+  .rankRow .avatar{width:34px}
+  .receipt summary{font-size:14px}
+  .keyCard code{font-size:16px}
+  dialog{padding:17px}.registration .checkLine{font-size:12px}
+}
+/* 内嵌页面右侧有平台浮标。关闭操作留在左侧，长标题可以换行。 */
+@media(max-width:760px){
+  .embedded #modal>.top{justify-content:flex-start;gap:12px}
+  .embedded #modal>.top .close{order:-1;flex:none;width:38px;height:38px}
+  .embedded #modalTitle{line-height:1.23;min-width:0}
+}

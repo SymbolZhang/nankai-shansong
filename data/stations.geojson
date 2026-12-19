@@ -1,0 +1,1415 @@
+{
+  "type": "FeatureCollection",
+  "name": "stations",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/13261768588",
+      "properties": {
+        "name": "南开大学东门",
+        "station": "南开大学东门",
+        "stationId": 0,
+        "kind": "校门",
+        "decision": "校外来餐的交接点",
+        "inCampus": true,
+        "node": 382,
+        "distance": 0.0,
+        "osm": "node/13261768588"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1723391,
+          39.1023369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13261840203",
+      "properties": {
+        "name": "南门",
+        "station": "南门",
+        "stationId": 1,
+        "kind": "校门",
+        "decision": "校外来餐的交接点",
+        "inCampus": true,
+        "node": 7,
+        "distance": 0.0,
+        "osm": "node/13261840203"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.164961,
+          39.0999469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13277611462",
+      "properties": {
+        "name": "南开大学西门",
+        "station": "南开大学西门",
+        "stationId": 2,
+        "kind": "校门",
+        "decision": "校外来餐的交接点",
+        "inCampus": true,
+        "node": 253,
+        "distance": 0.0,
+        "osm": "node/13277611462"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1499825,
+          39.1050808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/267172630",
+      "properties": {
+        "name": "综合教学楼（教学2主楼）",
+        "station": "综合教学楼（教学2主楼）",
+        "stationId": 3,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 309,
+        "distance": 30.18,
+        "building": "university",
+        "osm": "way/267172630"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1646703,
+          39.1024941
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543826738",
+      "properties": {
+        "name": "西区公寓9号楼",
+        "station": "西区公寓9号楼",
+        "stationId": 4,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 269,
+        "distance": 26.31,
+        "building": "dormitory",
+        "osm": "way/543826738"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1534748,
+          39.1047214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543826742",
+      "properties": {
+        "name": "文科创新楼",
+        "station": "文科创新楼",
+        "stationId": 5,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 302,
+        "distance": 21.22,
+        "building": "university",
+        "osm": "way/543826742"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1627935,
+          39.1027274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543826747",
+      "properties": {
+        "name": "主楼",
+        "station": "主楼",
+        "stationId": 6,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 191,
+        "distance": 17.98,
+        "building": "college",
+        "osm": "way/543826747"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1648826,
+          39.1009805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543826769",
+      "properties": {
+        "name": "南开大学商学院",
+        "station": "南开大学商学院",
+        "stationId": 7,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 255,
+        "distance": 97.34,
+        "building": "college",
+        "osm": "way/543826769"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1499246,
+          39.1036577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543830002",
+      "properties": {
+        "name": "经济学院第二教学楼",
+        "station": "经济学院第二教学楼",
+        "stationId": 8,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 162,
+        "distance": 48.54,
+        "building": "university",
+        "osm": "way/543830002"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1561986,
+          39.1015275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543834370",
+      "properties": {
+        "name": "南开大学新图书馆",
+        "station": "南开大学新图书馆",
+        "stationId": 9,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 171,
+        "distance": 49.66,
+        "amenity": "library",
+        "building": "yes",
+        "osm": "way/543834370"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1593736,
+          39.1019129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543834371",
+      "properties": {
+        "name": "电教中心",
+        "station": "电教中心",
+        "stationId": 10,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 174,
+        "distance": 23.88,
+        "building": "university",
+        "osm": "way/543834371"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.160379,
+          39.1023524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543834374",
+      "properties": {
+        "name": "化学学院",
+        "station": "化学学院",
+        "stationId": 11,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 122,
+        "distance": 23.46,
+        "building": "university",
+        "osm": "way/543834374"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1618177,
+          39.1019131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543834376",
+      "properties": {
+        "name": "第四教学楼",
+        "station": "第四教学楼",
+        "stationId": 12,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 13,
+        "distance": 32.91,
+        "building": "college",
+        "osm": "way/543834376"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1637876,
+          39.1014231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543834381",
+      "properties": {
+        "name": "南开大学综合实验楼",
+        "station": "南开大学综合实验楼",
+        "stationId": 13,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 238,
+        "distance": 33.58,
+        "building": "university",
+        "osm": "way/543834381"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1703198,
+          39.101587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543834383",
+      "properties": {
+        "name": "南开大学体育中心",
+        "station": "南开大学体育中心",
+        "stationId": 14,
+        "kind": "其他",
+        "decision": "活动场馆入口交接",
+        "inCampus": true,
+        "node": 374,
+        "distance": 61.49,
+        "building": "yes",
+        "osm": "way/543834383"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.167002,
+          39.1044475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543834386",
+      "properties": {
+        "name": "南开大学体育馆",
+        "station": "南开大学体育馆",
+        "stationId": 15,
+        "kind": "其他",
+        "decision": "活动场馆入口交接",
+        "inCampus": true,
+        "node": 332,
+        "distance": 45.65,
+        "building": "yes",
+        "osm": "way/543834386"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1653693,
+          39.1044138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543866663",
+      "properties": {
+        "name": "历史学院",
+        "station": "历史学院",
+        "stationId": 16,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 179,
+        "distance": 22.8,
+        "building": "university",
+        "osm": "way/543866663"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1603357,
+          39.1011832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543866664",
+      "properties": {
+        "name": "伯苓楼（高科技楼）",
+        "station": "伯苓楼（高科技楼）",
+        "stationId": 17,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 167,
+        "distance": 33.21,
+        "building": "university",
+        "osm": "way/543866664"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1578409,
+          39.1022632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543866665",
+      "properties": {
+        "name": "成人教育学院",
+        "station": "成人教育学院",
+        "stationId": 18,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 411,
+        "distance": 16.92,
+        "building": "university",
+        "osm": "way/543866665"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1574501,
+          39.101747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543866666",
+      "properties": {
+        "name": "经济学院",
+        "station": "经济学院",
+        "stationId": 19,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 161,
+        "distance": 27.2,
+        "building": "university",
+        "osm": "way/543866666"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1562098,
+          39.1022106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543866680",
+      "properties": {
+        "name": "8号学生公寓",
+        "station": "8号学生公寓",
+        "stationId": 20,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 290,
+        "distance": 29.09,
+        "building": "dormitory",
+        "osm": "way/543866680"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1539862,
+          39.1070171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543866682",
+      "properties": {
+        "name": "7号学生公寓",
+        "station": "7号学生公寓",
+        "stationId": 21,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 439,
+        "distance": 11.74,
+        "building": "dormitory",
+        "osm": "way/543866682"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1546225,
+          39.1059831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543866683",
+      "properties": {
+        "name": "6号学生公寓",
+        "station": "6号学生公寓",
+        "stationId": 22,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 437,
+        "distance": 25.05,
+        "building": "dormitory",
+        "osm": "way/543866683"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1551758,
+          39.1057753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543877987",
+      "properties": {
+        "name": "学者公寓A座",
+        "station": "学者公寓A座",
+        "stationId": 23,
+        "kind": "住宅",
+        "decision": "住户楼下交接",
+        "inCampus": true,
+        "node": 261,
+        "distance": 7.46,
+        "building": "apartments",
+        "osm": "way/543877987"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1510883,
+          39.1046442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543877988",
+      "properties": {
+        "name": "学者公寓B座",
+        "station": "学者公寓B座",
+        "stationId": 24,
+        "kind": "住宅",
+        "decision": "住户楼下交接",
+        "inCampus": true,
+        "node": 265,
+        "distance": 0.51,
+        "building": "apartments",
+        "osm": "way/543877988"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1510821,
+          39.104393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543877990",
+      "properties": {
+        "name": "二食堂",
+        "station": "二食堂",
+        "stationId": 25,
+        "kind": "商家",
+        "decision": "餐饮取餐点",
+        "inCampus": true,
+        "node": 125,
+        "distance": 37.81,
+        "amenity": "restaurant",
+        "building": "yes",
+        "osm": "way/543877990"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1603764,
+          39.1037024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543877991",
+      "properties": {
+        "name": "一食堂",
+        "station": "一食堂",
+        "stationId": 26,
+        "kind": "商家",
+        "decision": "餐饮取餐点",
+        "inCampus": true,
+        "node": 126,
+        "distance": 27.97,
+        "amenity": "restaurant",
+        "building": "yes",
+        "osm": "way/543877991"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1608144,
+          39.1033207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878006",
+      "properties": {
+        "name": "学生13宿舍",
+        "station": "学生13宿舍",
+        "stationId": 27,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 321,
+        "distance": 18.75,
+        "building": "dormitory",
+        "osm": "way/543878006"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1639033,
+          39.103566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878007",
+      "properties": {
+        "name": "学生20宿舍",
+        "station": "学生20宿舍",
+        "stationId": 28,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 326,
+        "distance": 18.57,
+        "building": "dormitory",
+        "osm": "way/543878007"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1647934,
+          39.1036099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878008",
+      "properties": {
+        "name": "学生12宿舍",
+        "station": "学生12宿舍",
+        "stationId": 29,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 323,
+        "distance": 19.03,
+        "building": "dormitory",
+        "osm": "way/543878008"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1656003,
+          39.1036483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878009",
+      "properties": {
+        "name": "学生8宿舍",
+        "station": "学生8宿舍",
+        "stationId": 30,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 329,
+        "distance": 14.94,
+        "building": "dormitory",
+        "osm": "way/543878009"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1656179,
+          39.1033297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878011",
+      "properties": {
+        "name": "学生10宿舍",
+        "station": "学生10宿舍",
+        "stationId": 31,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 451,
+        "distance": 10.15,
+        "building": "dormitory",
+        "osm": "way/543878011"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.163903,
+          39.1032596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878013",
+      "properties": {
+        "name": "汉院北楼",
+        "station": "汉院北楼",
+        "stationId": 32,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 311,
+        "distance": 16.86,
+        "building": "yes",
+        "osm": "way/543878013"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1656057,
+          39.1029884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878014",
+      "properties": {
+        "name": "南开大学旧图书馆（文中馆）",
+        "station": "南开大学旧图书馆（文中馆）",
+        "stationId": 33,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 344,
+        "distance": 27.13,
+        "amenity": "library",
+        "building": "yes",
+        "osm": "way/543878014"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1669471,
+          39.1034777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543878020",
+      "properties": {
+        "name": "学生16宿舍",
+        "station": "学生16宿舍",
+        "stationId": 34,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 92,
+        "distance": 30.71,
+        "building": "dormitory",
+        "osm": "way/543878020"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1617891,
+          39.1042675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/550835723",
+      "properties": {
+        "name": "思源堂",
+        "station": "思源堂",
+        "stationId": 35,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 56,
+        "distance": 21.8,
+        "building": "university",
+        "osm": "way/550835723"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1693811,
+          39.1007678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/550835724",
+      "properties": {
+        "name": "蒙民伟楼",
+        "station": "蒙民伟楼",
+        "stationId": 36,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 240,
+        "distance": 27.71,
+        "building": "university",
+        "osm": "way/550835724"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1702685,
+          39.1009662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/555894481",
+      "properties": {
+        "name": "东方艺术大楼",
+        "station": "东方艺术大楼（东）",
+        "stationId": 37,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 40,
+        "distance": 36.44,
+        "building": "college",
+        "osm": "way/555894481"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1669015,
+          39.1016104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/555894515",
+      "properties": {
+        "name": "学生活动中心",
+        "station": "学生活动中心",
+        "stationId": 38,
+        "kind": "其他",
+        "decision": "活动场馆入口交接",
+        "inCampus": true,
+        "node": 246,
+        "distance": 35.89,
+        "building": "university",
+        "osm": "way/555894515"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1574253,
+          39.1046989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/609324541",
+      "properties": {
+        "name": "物理学院（第三教学楼）",
+        "station": "物理学院（第三教学楼）",
+        "stationId": 39,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 147,
+        "distance": 25.11,
+        "building": "yes",
+        "osm": "way/609324541"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1659245,
+          39.101548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/609325726",
+      "properties": {
+        "name": "物理科学学院",
+        "station": "物理科学学院",
+        "stationId": 40,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 16,
+        "distance": 17.1,
+        "building": "yes",
+        "osm": "way/609325726"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1630298,
+          39.1009437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/609325728",
+      "properties": {
+        "name": "行政楼",
+        "station": "行政楼",
+        "stationId": 41,
+        "kind": "办公",
+        "decision": "工作场所门口交接",
+        "inCampus": true,
+        "node": 103,
+        "distance": 46.71,
+        "building": "yes",
+        "osm": "way/609325728"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1692276,
+          39.1039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/609325732",
+      "properties": {
+        "name": "三食堂",
+        "station": "三食堂",
+        "stationId": 42,
+        "kind": "商家",
+        "decision": "餐饮取餐点",
+        "inCampus": true,
+        "node": 242,
+        "distance": 31.52,
+        "amenity": "restaurant",
+        "building": "yes",
+        "osm": "way/609325732"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1592866,
+          39.1036387
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/891017973",
+      "properties": {
+        "name": "3号学生公寓",
+        "station": "3号学生公寓",
+        "stationId": 43,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 277,
+        "distance": 17.0,
+        "building": "apartments",
+        "osm": "way/891017973"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.153636,
+          39.1060622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/891017992",
+      "properties": {
+        "name": "1号学生公寓",
+        "station": "1号学生公寓",
+        "stationId": 44,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 271,
+        "distance": 14.58,
+        "building": "apartments",
+        "osm": "way/891017992"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1536049,
+          39.1053263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/891018036",
+      "properties": {
+        "name": "2号学生公寓",
+        "station": "2号学生公寓",
+        "stationId": 45,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 286,
+        "distance": 16.6,
+        "building": "apartments",
+        "osm": "way/891018036"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1536031,
+          39.1056945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/891018068",
+      "properties": {
+        "name": "学生22宿舍",
+        "station": "学生22宿舍",
+        "stationId": 46,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 250,
+        "distance": 29.8,
+        "building": "apartments",
+        "osm": "way/891018068"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.150736,
+          39.1053259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/891018120",
+      "properties": {
+        "name": "4号学生公寓",
+        "station": "4号学生公寓",
+        "stationId": 47,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 281,
+        "distance": 12.36,
+        "building": "apartments",
+        "osm": "way/891018120"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1536971,
+          39.1064301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1162673000",
+      "properties": {
+        "name": "南开大学出版社及书店",
+        "station": "南开大学出版社及书店",
+        "stationId": 48,
+        "kind": "办公",
+        "decision": "工作场所门口交接",
+        "inCampus": true,
+        "node": 76,
+        "distance": 30.38,
+        "building": "yes",
+        "osm": "way/1162673000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1520619,
+          39.1047653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1334514068",
+      "properties": {
+        "name": "静园餐厅",
+        "station": "静园餐厅",
+        "stationId": 49,
+        "kind": "商家",
+        "decision": "餐饮取餐点",
+        "inCampus": true,
+        "node": 365,
+        "distance": 30.4,
+        "amenity": "restaurant",
+        "building": "yes",
+        "osm": "way/1334514068"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1714757,
+          39.104923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1335040507",
+      "properties": {
+        "name": "学生5宿舍",
+        "station": "学生5宿舍",
+        "stationId": 50,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 303,
+        "distance": 16.03,
+        "building": "yes",
+        "osm": "way/1335040507"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1627619,
+          39.1030621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1337184531",
+      "properties": {
+        "name": "学生21宿舍",
+        "station": "学生21宿舍（北）",
+        "stationId": 51,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 418,
+        "distance": 51.72,
+        "building": "yes",
+        "osm": "way/1337184531"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1583475,
+          39.1049299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1337184532",
+      "properties": {
+        "name": "学生21宿舍",
+        "station": "学生21宿舍（南）",
+        "stationId": 52,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 247,
+        "distance": 24.67,
+        "building": "yes",
+        "osm": "way/1337184532"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1583515,
+          39.1045679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1337184534",
+      "properties": {
+        "name": "学生18宿舍",
+        "station": "学生18宿舍",
+        "stationId": 53,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 425,
+        "distance": 73.27,
+        "building": "dormitory",
+        "osm": "way/1337184534"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1617814,
+          39.1049511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1337184535",
+      "properties": {
+        "name": "学生17宿舍",
+        "station": "学生17宿舍",
+        "stationId": 54,
+        "kind": "宿舍",
+        "decision": "宿舍楼下交接",
+        "inCampus": true,
+        "node": 426,
+        "distance": 65.59,
+        "building": "dormitory",
+        "osm": "way/1337184535"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1617813,
+          39.1046112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1357190636",
+      "properties": {
+        "name": "东方艺术大楼",
+        "station": "东方艺术大楼（西）",
+        "stationId": 55,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 67,
+        "distance": 39.04,
+        "building": "college",
+        "osm": "way/1357190636"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1665325,
+          39.1017435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1465263479",
+      "properties": {
+        "name": "外语学院（第七教学楼）",
+        "station": "外语学院（第七教学楼）",
+        "stationId": 56,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 243,
+        "distance": 32.23,
+        "building": "yes",
+        "osm": "way/1465263479"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1590943,
+          39.1030649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1488619496",
+      "properties": {
+        "name": "省身楼",
+        "station": "省身楼",
+        "stationId": 57,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 23,
+        "distance": 76.2,
+        "building": "university",
+        "osm": "way/1488619496"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1634864,
+          39.0999983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1488619497",
+      "properties": {
+        "name": "石先楼",
+        "station": "石先楼",
+        "stationId": 58,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 197,
+        "distance": 21.66,
+        "building": "university",
+        "osm": "way/1488619497"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1660152,
+          39.1006107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1488619498",
+      "properties": {
+        "name": "海冰楼",
+        "station": "海冰楼",
+        "stationId": 59,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 342,
+        "distance": 23.41,
+        "building": "university",
+        "osm": "way/1488619498"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1682196,
+          39.1027587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1494642908",
+      "properties": {
+        "name": "图书馆经济学院分馆",
+        "station": "图书馆经济学院分馆",
+        "stationId": 60,
+        "kind": "教学",
+        "decision": "教学科研或自习楼宇门口交接",
+        "inCampus": true,
+        "node": 163,
+        "distance": 29.75,
+        "amenity": "library",
+        "building": "yes",
+        "osm": "way/1494642908"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          117.1555964,
+          39.1019335
+        ]
+      }
+    }
+  ],
+  "attribution": "© OpenStreetMap contributors · ODbL 1.0",
+  "timestamp": "2026-12-18T16:40:19Z"
+}

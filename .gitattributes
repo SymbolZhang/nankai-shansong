@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.wasm binary
+*.png binary
+*.webp binary
+*.gz binary
+*.csv -text whitespace=cr-at-eol
+*.hpp linguist-vendored
+*.geojson linguist-generated
+**/campus.json linguist-generated
+nankai-live/cpp/graph.json linguist-generated
+南开闪送.html linguist-generated
+*.wasm linguist-generated

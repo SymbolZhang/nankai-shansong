@@ -1,0 +1,16 @@
+{
+  "name": "南开闪送 · 八里台骑手站",
+  "short_name": "南开闪送",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#ffda00",
+  "background_color": "#fffdf5",
+  "icons": [
+    {
+      "src": "/live/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

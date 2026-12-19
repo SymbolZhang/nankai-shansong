@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffda00">
+<title>南开闪送 · 八里台骑手站</title>
+<meta name="description" content="和同学在南开大学八里台校区一起模拟接单、规划路线，挑战骑手榜。">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="南开闪送">
+<link rel="icon" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/live/app-icon.png">
+<link rel="manifest" href="/live/app.webmanifest">
+<link rel="stylesheet" href="/live/style.css">
+<link rel="stylesheet" href="/live/online.css">
+<link rel="preload" as="fetch" href="/live/engine.wasm" crossorigin>
+<link rel="preload" as="fetch" href="/live/campus.json" crossorigin>
+</head>
+<body>
+<header>
+  <button class="brand" data-action="campus" title="全校地图">
+    <svg viewBox="0 0 58 46" fill="none" aria-hidden="true"><rect x="6" width="49" height="46" rx="10" transform="skewX(-7)" fill="#ffda00"/><path d="m9 32 17-20L51 6l-6 8-15 4 14-1-5 6-13 3 11-1L11 42l12-14H13l16-13-20 17Z" fill="currentColor"/></svg>
+    <strong>南开闪送</strong>
+  </button>
+  <button class="campus" data-action="campus"><i data-icon="pin"></i>南开大学 · 八里台校区</button>
+  <div id="online" role="status"><span></span>连接中</div>
+  <button class="headAction" data-action="rank" aria-label="骑手榜"><i data-icon="trophy"></i>骑手榜</button>
+  <button class="headAction" data-action="invite" aria-label="邀请同学"><i data-icon="share"></i><span>邀请同学</span></button>
+  <button id="profile" data-action="profile" aria-label="注册骑手"></button>
+</header>
+<main>
+  <aside id="orders">
+    <button id="grip" data-action="drawer" aria-label="展开或收起订单"></button>
+    <nav aria-label="订单状态">
+      <button data-tab="board" class="active">抢单大厅</button>
+      <button data-tab="trip">配送中<sup id="running"></sup></button>
+      <button data-tab="history">已完成</button>
+    </nav>
+    <section id="toolbar"></section>
+    <section id="list" aria-label="订单列表"></section>
+  </aside>
+  <section id="map" aria-label="南开大学八里台校区配送地图">
+    <canvas id="ground"></canvas><canvas id="lines"></canvas><div id="markers"></div>
+    <div id="searchArea">
+      <div class="float finder"><i data-icon="search"></i><input id="search" type="search" autocomplete="off" placeholder="搜索校园地点" aria-label="搜索校园地点"></div>
+      <div class="float" id="results" hidden></div>
+    </div>
+    <button class="float layers" data-action="layers" title="地图图层" aria-label="地图图层"><i data-icon="layers"></i><span>图层</span></button>
+    <div class="float" id="layers" hidden></div>
+    <div class="maptools">
+      <div class="float zoom"><button data-action="plus" aria-label="放大地图"><i data-icon="plus"></i></button><button data-action="minus" aria-label="缩小地图"><i data-icon="minus"></i></button></div>
+      <button class="float" data-action="campus" aria-label="全校地图" title="全校地图"><i data-icon="fit"></i></button>
+      <button class="float" data-action="locate" aria-label="我的位置" title="我的位置"><i data-icon="locate"></i></button>
+    </div>
+    <button id="summary" class="float" data-action="summary" hidden></button>
+    <a class="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+  </section>
+</main>
+<div id="network" role="status" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<div id="loading" role="status">正在载入八里台校园地图…</div>
+<script src="/live/icons.js"></script>
+<script src="/live/terrain.js"></script>
+<script src="/live/map.js"></script>
+<script type="module" src="/live/app.js"></script>
+</body></html>

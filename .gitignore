@@ -1,0 +1,36 @@
+# Local builds and packages
+.build/
+node_modules/
+.studio-dist/
+.wrangler/
+dist/
+__pycache__/
+*.py[cod]
+*.zip
+*.log
+*.o
+*.pdb
+*.exe
+/engine-tests
+
+# Local accounts, exports, credentials and state
+.private/
+.local/
+.env
+.env.*
+.dev.vars*
+.secrets/
+*.nkb
+*.pem
+*.key
+*.db
+*.db-*
+*.sqlite*
+*.csv
+!/data/*.csv
+exports/
+uploads/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
